@@ -1,0 +1,30 @@
+#mits-assistant-launcher, #mits-assistant-panel, #mits-assistant-confirm {
+  font-family: system-ui, -apple-system, Segoe UI, sans-serif !important;
+}
+#mits-assistant-launcher {
+  position: fixed !important; right: 22px !important; bottom: 22px !important;
+  z-index: 2147483647 !important; border: 0 !important; border-radius: 8px !important;
+  padding: 13px 18px !important; color: #fff !important; background: #176b45 !important;
+  font-size: 14px !important; font-weight: 700 !important; cursor: pointer !important;
+  box-shadow: 0 4px 16px #0004 !important;
+}
+#mits-assistant-panel, #mits-assistant-confirm {
+  position: fixed !important; z-index: 2147483647 !important; right: 22px !important;
+  bottom: 78px !important; width: min(360px, calc(100vw - 32px)) !important;
+  padding: 16px !important; color: #18212f !important; background: #fff !important;
+  border: 1px solid #d7dde5 !important; border-radius: 10px !important;
+  box-shadow: 0 8px 30px #0003 !important; font-size: 13px !important;
+}
+#mits-assistant-panel h2, #mits-assistant-confirm h2 {
+  margin: 0 0 8px !important; font-size: 16px !important;
+}
+#mits-assistant-panel p, #mits-assistant-confirm p { margin: 7px 0 !important; }
+#mits-assistant-panel button, #mits-assistant-confirm button {
+  margin: 8px 6px 0 0 !important; padding: 9px 12px !important;
+  border: 0 !important; border-radius: 6px !important; cursor: pointer !important;
+  font-size: 13px !important; font-weight: 650 !important;
+}
+.mits-primary { color: #fff !important; background: #176b45 !important; }
+.mits-secondary { color: #18212f !important; background: #e8edf3 !important; }
+.mits-danger { color: #fff !important; background: #b42318 !important; }
+.mits-small { color: #64748b !important; font-size: 11px !important; }

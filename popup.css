@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body {
+  width: 290px;
+  margin: 0;
+  padding: 16px;
+  color: #18212f;
+  background: #f8fafc;
+  font: 14px/1.45 system-ui, -apple-system, Segoe UI, sans-serif;
+}
+h1 { margin: 0 0 10px; font-size: 17px; }
+p { margin: 8px 0; }
+.muted { color: #5b6472; }
+.small { font-size: 12px; }
+.note {
+  margin: 12px 0;
+  padding: 10px;
+  border-left: 3px solid #2563eb;
+  background: #eff6ff;
+  border-radius: 4px;
+}
+code { font-size: 11px; }
