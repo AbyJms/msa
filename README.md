@@ -1,39 +1,40 @@
-# MITS Survey Assistant
+# Survey Assistant
 
-A local browser extension based on the supplied userscript.
+**Automating the art of getting surveys out of the way.**
 
-## What it does
-- Activates only when the current URL path contains `/survey/user`.
-- On the survey-list page, finds links containing `/survey/user/answer/`.
-- Builds a queue and opens surveys one at a time in the same tab.
-- For each radio-question group, prefers an option whose label contains `Neutral`; if none exists, it selects the middle option.
-- Pauses for your review and requires you to click **Confirm and submit** on every survey.
-- Includes a pause control and avoids automatically retrying a submission when the page does not navigate.
+A lightweight browser extension that automates repetitive online survey submissions. It detects pending surveys, selects predefined response options (currently intended to prefer Neutral or fall back to the middle option), and streamlines the submission process.
 
-## Install in Firefox
-1. Extract the ZIP to a permanent folder.
-2. Open `about:debugging#/runtime/this-firefox`.
-3. Select **Load Temporary Add-on…**.
-4. Choose the `manifest.json` file in the extracted folder.
+Designed for people who have better things to do than manually complete 20+ repetitive surveys.
 
-Temporary add-ons may need to be loaded again after restarting Firefox.
+## Features
 
-## Install in Chrome / Chromium
-1. Extract the ZIP to a permanent folder.
-2. Open `chrome://extensions`.
-3. Enable **Developer mode**.
-4. Select **Load unpacked** and choose the extracted folder.
+- **Automatic Survey Detection:** Finds available survey links on the current page.
+- **Automated Responses:** Selects Neutral when available, otherwise falls back to the middle option.
+- **Sequential Processing:** Processes surveys one at a time using a queue.
+- **Submission Confirmation:** Allows users to review selected responses before submitting.
+- **Duplicate Protection:** Prevents accidental repeated processing.
+- **Manual Control:** Users can pause the automation at any point.
 
-## Restrict it to your portal (recommended)
-The manifest currently permits the content script to load on all sites, but the script immediately exits unless the URL path contains `/survey/user`. For tighter permissions, replace `<all_urls>` in both `matches` and `host_permissions` with the exact portal origin pattern, for example:
+## Installation
 
-`https://your-portal.example/*`
+### Firefox
+1. Extract the ZIP into a permanent folder.
+2. Navigate to `about:debugging#/runtime/this-firefox`.
+3. Click **Load Temporary Add-on**.
+4. Select `manifest.json`.
 
-Use the actual hostname shown in your browser address bar.
+### Chrome / Chromium
+1. Extract the ZIP.
+2. Navigate to `chrome://extensions`.
+3. Enable **Developer Mode**.
+4. Click **Load unpacked**.
+5. Select the extension folder.
 
-## Important notes
-- This is a personal local extension, not a server-side integration.
-- It does not bypass login, CAPTCHA, access controls, or portal restrictions.
-- The extension cannot verify whether the institution permits automated survey completion. Use it only if permitted, and ensure every answer reflects your actual feedback.
-- Portal markup can change. If the portal changes its radio labels or submit button, the selectors in `content.js` may need adjustment.
-- Test with one survey first and verify the portal's confirmation/status page.
+## Notes
+- Runs locally in the browser.
+- Does not require an external server.
+- Currently supports radio-button-based surveys.
+- Website structure changes may require selector updates.
+- Review responses before submission and use only where permitted.
+
+*Less clicking. Less repetition. More time for literally anything else.*
